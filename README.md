@@ -15,7 +15,7 @@
 
 <div align="center">
 
-[📦 Descargar APK — v1.1](https://github.com/AngelDev2343/MarketPlaceOnly/releases/download/1.1_Signed/MarketPlaceOnly-Signed.apk)
+[📦 Descargar APK — v1.2](https://github.com/AngelDev2343/MarketPlaceOnly/releases/download/1.2/MarketPlaceOnly-1.2.apk)
 
 </div>
 
@@ -59,8 +59,9 @@ Facebook está diseñado para mantenerte dentro de su ecosistema. Esta app rompe
 ## ✨ Funcionalidades
 
 - 🏠 **Apertura directa** en Facebook Marketplace al iniciar la app
-- 🚫 **Bloqueo automático** de feed, reels, amigos, watch, grupos, mensajes y notificaciones
-- 🔄 **Redirección inteligente** — cualquier intento de salir de Marketplace vuelve al inicio
+- 🚫 **Bloqueo automático** de feed, reels, amigos, watch, grupos, mensajes, historias, perfil y el resto de Facebook
+- 🔄 **Redirección inteligente** — cualquier intento de salir de Marketplace vuelve al inicio. El inicio de sesión y la verificación de la cuenta siguen disponibles
+- 📷 **Subir fotos** al publicar: galería o cámara, varias imágenes a la vez
 - 📱 **Botón atrás nativo** del teléfono completamente funcional
 - 🚫 Sin publicidad adicional, sin tracking, sin cuentas propias.
 
@@ -110,7 +111,7 @@ Sin procesamiento en la nube.
 ## 🛠️ Estado del proyecto
 
 - **Estado:** Estable
-- **Versión actual:** 1.1
+- **Versión actual:** 1.2
 - **Naturaleza:** Utilidad minimalista
 - **Enfoque:** Productividad y foco
 
